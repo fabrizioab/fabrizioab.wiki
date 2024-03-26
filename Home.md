@@ -1,1 +1,1 @@
-[Welcome to the fabrizioab wiki!](https://github.com/fabrizioab/fabrizioab/wiki/1.-INTRODUCCI%C3%93N-A-JUPYTER)
+https://github.com/fabrizioab/fabrizioab/wiki/1.-INTRODUCCI%C3%93N-A-JUPYTER
