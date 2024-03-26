@@ -1,5 +1,15 @@
 # 1. FORMATO DE PÁRRAFOS
 
+```marckdown
+
+```marckdown/python
+
+Contenido del texto en código.
+
+``` #con estas tildes inversas se cierra el cuadro de código
+
+```
+
 *Para crear un título principal se utiliza la siguiente secuencia:*
 
 ```marckdown
@@ -64,16 +74,17 @@ Para agregar enlaces de páginas web se debe realizar de la siguiente manera:
 # 3. TABLAS
 `Python` utiliza los siguientes colores por defecto:
 
-|**Nombre**|**Abreviatura**|**Color**|
-| :---: | :---: | :---: |
-| `blue` | <mark> b <mark> | azul |
-| `green` | <mark> g <mark> | verde |
-| `red` | <mark> r <mark> | rojo |
-| `cyan` | <mark> c <mark> | cian |
-| `magenta` | <mark> m <mark> | magenta |
-| `yellow` | <mark> y <mark> | amarillo |
-| `black` | <mark> k <mark> | negro |
-| `white` | <mark> w <mark> | blanco? |
+|**Usos de la tierra**|**Densidad**|
+| :---: | :---: |
+| `Pre urbanas` | <mark> 15 hab/parcela <mark> |
+| `Nivel socio económico A` | <mark> 8 hab/vivienda <mark> |
+| `Nivel socio económico B` | <mark> 7 hab/vivienda <mark> |
+| `Nivel socio económico C` | <mark> 6 hab/vivienda <mark> |
+| `Nivel socio económico D` | <mark> 5 hab/vivienda <mark> |
+| `Vivienda tipo club` | <mark> 5 hab/vivienda <mark> |
+| `Vivienda temporal o vacaional` | <mark> 5 hab/vivienda <mark> |
+| `Vivienda en terreno mancomunado` | <mark> 7 hab/vivienda <mark> |
+| `Usos especiales` | <mark> De acuerdo al uso <mark> |
 ---
 # 4. IMÁGENES
 Las imágenes se colocan de la siguiente manera, es similar al del código para link de páginas web pero se le añade el signo de admiración _!_
