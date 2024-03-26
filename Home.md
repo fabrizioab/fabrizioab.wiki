@@ -99,7 +99,7 @@ Adicionalmente, cualquier captura de pantalla puede copiarse en una de estas cel
 ```markdown
 ![image.png](attachment:image.png)
 ```
-![image.png](attachment:image.png)
+![image](https://github.com/fabrizioab/fabrizioab/assets/150717467/08a3bd5c-489b-4553-9b49-3ce0fc604f7f)
 ---
 # 5. LaTeX
 Hay dos maneras de colocar texto en formato LaTeX:
@@ -114,3 +114,4 @@ La siguiente ecuación aparece en esta misma línea: $V = \frac{R^{2/3}\times S^
 
 La siguiente ecuación aparecerá de manera independiente en un solo párrafo: $$V = \frac{R^{2/3}\times S^{1/2}}{n}$$
 ---
+***
