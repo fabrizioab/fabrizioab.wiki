@@ -1,16 +1,20 @@
----
-**INTRODUCCIÓN A LA PROGRAMACIÓN EN JUPYTER**
----
+# 1. FORMATO DE PÁRRAFOS
+
 *Para crear un título principal como lo anterior se utiliza la siguiente secuencia:*
 ```marckdown
 ---
+
 **INTRODUCCIÓN A LA PROGRAMACIÓN EN JUPYTER**
----
-Curso de ABASTECIMIENTO DE AGUA Y ALCANTARILLADO - SA253 - **FIC UNI**
+
 ---
 ```
 ---
-*Para crear secciones se utilizan la siguiente secuencia:*
+
+**INTRODUCCIÓN A LA PROGRAMACIÓN EN JUPYTER**
+
+---
+---
+*Para crear secciones (como FORMATO DE PÁRRAFOS) se utilizan la siguiente secuencia:*
 ```markdown
 # Sección 1
 # Sección 2
@@ -18,8 +22,7 @@ Curso de ABASTECIMIENTO DE AGUA Y ALCANTARILLADO - SA253 - **FIC UNI**
 ### Sub-sección debajo de la subsección 2.2
 # Sección 3
 ```
----
-# 1. FORMATO DE PÁRRAFOS
+
 Para realizar diferentes formas al momento de escribir, como **negrita**, *cursivas*, ***cursiva y negrita***, listas, etc. Se pueden realizar de la siguiente manera:
 ```markdown
 **Información general del curso**
