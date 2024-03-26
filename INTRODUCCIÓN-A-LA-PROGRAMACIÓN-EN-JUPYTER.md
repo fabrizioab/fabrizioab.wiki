@@ -1,6 +1,7 @@
 # 1. FORMATO DE PÁRRAFOS
 
-*Para crear un título principal como lo anterior se utiliza la siguiente secuencia:*
+*Para crear un título principal se utiliza la siguiente secuencia:*
+
 ```marckdown
 ---
 
