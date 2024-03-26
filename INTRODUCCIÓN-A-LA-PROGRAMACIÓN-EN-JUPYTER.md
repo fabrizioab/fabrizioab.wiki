@@ -109,5 +109,6 @@ En el siguiente link se puede realizar cualquier tipo de formulación en formato
 La siguiente ecuación aparece en esta misma línea: $V = \frac{R^{2/3}\times S^{1/2}}{n}$
 
 La siguiente ecuación aparecerá de manera independiente en un solo párrafo: $$V = \frac{R^{2/3}\times S^{1/2}}{n}$$
+
 ---
 ***
