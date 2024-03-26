@@ -1,5 +1,6 @@
 # 1. FORMATO DE PÁRRAFOS
 
+El siguiente cuadro de código es la forma en cómo se editan los códigos para poder elaborar el contenido en marckdown o en python:
 ```marckdown
 
 ```marckdown/python
