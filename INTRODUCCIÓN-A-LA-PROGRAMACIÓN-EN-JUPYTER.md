@@ -72,7 +72,24 @@ Para agregar enlaces de páginas web se debe realizar de la siguiente manera:
 
 ---
 # 3. TABLAS
-`Python` utiliza los siguientes colores por defecto:
+
+```marckdown
+Población según la guía de Sedapal:
+
+|**Usos de la tierra**|**Densidad**|
+| :---: | :---: |
+| `Pre urbanas` | <mark> 15 hab/parcela <mark> |
+| `Nivel socio económico A` | <mark> 8 hab/vivienda <mark> |
+| `Nivel socio económico B` | <mark> 7 hab/vivienda <mark> |
+| `Nivel socio económico C` | <mark> 6 hab/vivienda <mark> |
+| `Nivel socio económico D` | <mark> 5 hab/vivienda <mark> |
+| `Vivienda tipo club` | <mark> 5 hab/vivienda <mark> |
+| `Vivienda temporal o vacaional` | <mark> 5 hab/vivienda <mark> |
+| `Vivienda en terreno mancomunado` | <mark> 7 hab/vivienda <mark> |
+| `Usos especiales` | <mark> De acuerdo al uso <mark> |
+```
+
+Población según la guía de Sedapal:
 
 |**Usos de la tierra**|**Densidad**|
 | :---: | :---: |
