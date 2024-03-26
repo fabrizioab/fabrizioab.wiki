@@ -52,7 +52,9 @@ Para agregar enlaces de páginas web se debe realizar de la siguiente manera:
 ```markdown
 [Frase que se verá en el párrafo](Link de la página web)
 ```
+
 [PhD. Ing. Ronald Gutiérrez Llantoy](https://ronaldrgutierrez.com/)
+
 ---
 # 3. TABLAS
 `Python` utiliza los siguientes colores por defecto:
