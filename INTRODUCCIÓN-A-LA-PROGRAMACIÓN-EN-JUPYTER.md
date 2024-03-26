@@ -45,7 +45,9 @@ Para realizar diferentes formas al momento de escribir, como **negrita**, *cursi
 - *Pre requisito: HH113*
 
 - ***Prof. PhD. Ing. Ronald Gutiérrez***
+```
 ---
+
 # 2. LINKS DE PÁGINAS WEB
 Para agregar enlaces de páginas web se debe realizar de la siguiente manera:
 
