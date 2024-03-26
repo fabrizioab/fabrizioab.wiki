@@ -1,8 +1,6 @@
 ---
 **INTRODUCCIÓN A LA PROGRAMACIÓN EN JUPYTER**
 ---
-**Curso de ABASTECIMIENTO DE AGUA Y ALCANTARILLADO - SA253 - FIC UNI**
----
 *Para crear un título principal como lo anterior se utiliza la siguiente secuencia:*
 ```marckdown
 ---
