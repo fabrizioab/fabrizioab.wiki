@@ -36,9 +36,7 @@ Para realizar diferentes formas al momento de escribir, como **negrita**, *cursi
 
 - ***Prof. PhD. Ing. Ronald Gutiérrez***
 ```
-
 ```python
-
 ```
 **INFORMACIÓN GENERAL DEL CURSO:**
 
